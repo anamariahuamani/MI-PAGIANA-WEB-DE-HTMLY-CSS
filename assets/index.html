@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de Ropa Elegante</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- RF-002: Barra de navegación -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- RF-003: Sección Inicio -->
+    <section id="inicio">
+      <h1>Bienvenido a Tienda Elegante</h1>
+      <p>Descubre las últimas tendencias en moda para esta temporada.</p>
+      <img src="img/tienda.jpg" alt="Nuestra tienda de ropa">
+    </section>
+
+    <!-- RF-004: Sección Catálogo con 3 tarjetas -->
+    <section id="catalogo">
+      <h2>Catálogo</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="img/camisa.jpg" alt="Camisa elegante">
+          <h3>Camisa Casual</h3>
+          <p>Comodidad y estilo para todos los días. $29.99</p>
+        </div>
+        <div class="card">
+          <img src="img/vestido.jpg" alt="Vestido elegante">
+          <h3>Vestido Elegante</h3>
+          <p>Perfecto para tus eventos especiales. $49.99</p>
+        </div>
+        <div class="card">
+          <img src="img/pantalon.jpg" alt="Pantalón clásico">
+          <h3>Pantalón Clásico</h3>
+          <p>Ideal para cualquier ocasión. $39.99</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RF-005: Sección Contacto -->
+    <section id="contacto">
+      <h2>Contáctanos</h2>
+      <form>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- RF-006: Footer -->
+  <footer>
+    <p>&copy; 2025 Tienda Elegante. Todos los derechos reservados.</p>
+    <p>Redes sociales: Facebook | Instagram | Twitter</p>
+  </footer>
+
+</body>
+</html>
+
+<!-- Nueva sección: Tarjetas de pago -->
+<section id="pagos">
+    <h2>Métodos de Pago</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="img/visa.png" alt="Visa">
+        <h3>visaSS</h3>
+      </div>
+      <div class="card">
+        <img src="img/mastercard.png" alt="MasterCard">
+        <h3>MasterCard</h3>
+      </div>
+      <div class="card">
+        <img src="img/paypal.png" alt="PayPal">
+        <h3>PayPal</h3>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
