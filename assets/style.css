@@ -109,7 +109,7 @@
   form button {
     margin-top: 15px;
     padding: 10px 20px;
-    background-color:mediumorchid
+    background-color:rgb(207, 124, 228)
     color: white;
     border: none;
     border-radius: 5px;
@@ -117,7 +117,7 @@
   }
   
   footer {
-    background-color:mediumorchid
+    background-color:rgb(202, 72, 235)
     color:rosybrown
     (255, 255, 255)55, 255, 255);
     text-align: center;
